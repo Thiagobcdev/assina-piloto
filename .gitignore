@@ -1,0 +1,4 @@
+.assina/
+cofre.json
+*.key
+.env
