@@ -24,12 +24,12 @@
     "tipo": "diretorio",
     "algoritmo": "sha256",
     "listaArquivos": "assinatura.arquivos.json",
-    "hash": "sha256:2822678d95c731765f9cd9fa7a201b4c28fcb63c91dd7f9c726ddab2e03af8a3",
+    "hash": "sha256:df87c940cbae29e5e2f40c8b39f0e18fe798eab63a318e6532aad53f20f099fa",
     "totalArquivos": 9
   },
   "assinatura": {
     "algoritmo": "ed25519",
-    "valor": "Nrb+d1MNiq8fwBZsR20p+u3sIQvsGWsQ2PEXEIwftDY2QrYwlpmQRhrDa81O8hlBy7JpPTC6qHQ8pGgc7R6KCA==",
-    "assinadoEm": "2026-12-17T19:48:31.008Z"
+    "valor": "sbp24ofciGZOXmKez748ihdre53HNHUojk2r403wzf763dpZwR/chsC5cx+lFTdNwgE6ZNjzfeZMUIvtXYoKDQ==",
+    "assinadoEm": "2026-12-17T19:52:38.923Z"
   }
 }

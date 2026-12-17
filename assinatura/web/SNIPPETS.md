@@ -12,7 +12,7 @@ Bloco no `<head>` (antes de `</head>`):
 <meta name="author" content="Thiago Barreto Clemente">
 <meta name="assina:id" content="TC-2026-0001">
 <meta name="assina:fingerprint" content="SHA256:Zsdbqzg6yTJI38PLMtTRVNEy453RyCHQEhpYooAVoAU=">
-<meta name="assina:verificacao" content="https://thiagobcdev.github.io/verificar?id=TC-2026-0001">
+<meta name="assina:verificacao" content="https://thiagobcdev.gitlab.io/verificar?id=TC-2026-0001">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Piloto assina","identifier":"TC-2026-0001","author":{"@type":"Person","name":"Thiago Barreto Clemente","url":"https://thiagobcdev.github.io"},"copyrightHolder":{"@type":"Person","name":"Thiago Barreto Clemente","url":"https://thiagobcdev.github.io"},"dateCreated":"2026-12-17T00:00:00.000Z","url":"https://thiagobcdev.github.io/assina-piloto/"}</script>
 ```
 
@@ -20,7 +20,7 @@ Bloco no fim do `<body>` (antes de `</body>`):
 
 ```html
 <footer data-assina-id="TC-2026-0001" style="margin-top:2rem;padding:1rem;text-align:center;font-size:0.85rem;opacity:0.85">
-  Desenvolvido por <a href="https://thiagobcdev.github.io" rel="author">Thiago Barreto Clemente</a> · <a href="https://thiagobcdev.github.io/verificar?id=TC-2026-0001">TC-2026-0001</a>
+  Desenvolvido por <a href="https://thiagobcdev.github.io" rel="author">Thiago Barreto Clemente</a> · <a href="https://thiagobcdev.gitlab.io/verificar?id=TC-2026-0001">TC-2026-0001</a>
 </footer>
 ```
 
@@ -32,7 +32,7 @@ Coloque no componente de layout raiz:
 const assinaturaMeta = {
   "id": "TC-2026-0001",
   "fingerprint": "SHA256:Zsdbqzg6yTJI38PLMtTRVNEy453RyCHQEhpYooAVoAU=",
-  "verificacao": "https://thiagobcdev.github.io/verificar?id=TC-2026-0001",
+  "verificacao": "https://thiagobcdev.gitlab.io/verificar?id=TC-2026-0001",
   "autor": "Thiago Barreto Clemente",
   "site": "https://thiagobcdev.github.io"
 };
@@ -62,7 +62,7 @@ export function AssinaturaFooter() {
 const site = "https://thiagobcdev.github.io";
 const autor = "Thiago Barreto Clemente";
 const id = "TC-2026-0001";
-const verificacao = "https://thiagobcdev.github.io/verificar?id=TC-2026-0001";
+const verificacao = "https://thiagobcdev.gitlab.io/verificar?id=TC-2026-0001";
 </script>
 ```
 
@@ -72,7 +72,7 @@ No Nuxt, adicione as meta tags em `app.head` / `useHead`.
 
 ```astro
 ---
-const assinatura = {"id":"TC-2026-0001","autor":"Thiago Barreto Clemente","site":"https://thiagobcdev.github.io","verificacao":"https://thiagobcdev.github.io/verificar?id=TC-2026-0001"};
+const assinatura = {"id":"TC-2026-0001","autor":"Thiago Barreto Clemente","site":"https://thiagobcdev.github.io","verificacao":"https://thiagobcdev.gitlab.io/verificar?id=TC-2026-0001"};
 ---
 <meta name="author" content={assinatura.autor} />
 <meta name="assina:id" content={assinatura.id} />

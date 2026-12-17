@@ -13,9 +13,9 @@ Projeto pessoal de exemplo para validar o fluxo completo do kit `assina` (identi
 3. Para verificacao manual (sem confiar neste site), siga `docs/verificacao-manual.md` no projeto do kit.
 
 <!-- assina:inicio:repo-readme v1 -->
-[![assina:v1 · TC-2026-0001](./assinatura-badge.svg)](https://thiagobcdev.github.io/verificar?id=TC-2026-0001)
+[![assina:v1 · TC-2026-0001](./assinatura-badge.svg)](https://thiagobcdev.gitlab.io/verificar?id=TC-2026-0001)
 
-**Assinado por Thiago Barreto Clemente** · ID `TC-2026-0001` · [Verificar assinatura](https://thiagobcdev.github.io/verificar?id=TC-2026-0001)
+**Assinado por Thiago Barreto Clemente** · ID `TC-2026-0001` · [Verificar assinatura](https://thiagobcdev.gitlab.io/verificar?id=TC-2026-0001)
 
 <sub>Fingerprint: `SHA256:Zsdbqzg6yTJI38PLMtTRVNEy453RyCHQEhpYooAVoAU=`</sub>
 <!-- assina:fim:repo-readme -->
