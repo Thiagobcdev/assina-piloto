@@ -1,0 +1,21 @@
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Assinado-Por",
+          "value": "Thiago Barreto Clemente <TC-2026-0001>"
+        },
+        {
+          "key": "X-Assinatura-Id",
+          "value": "TC-2026-0001"
+        },
+        {
+          "key": "Link",
+          "value": "</.well-known/assinatura.json>; rel=\"author-signature\""
+        }
+      ]
+    }
+  ]
+}

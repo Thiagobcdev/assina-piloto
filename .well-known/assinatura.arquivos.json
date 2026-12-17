@@ -1,0 +1,54 @@
+{
+  "spec": "assinatura/v1",
+  "tipo": "arvore-arquivos",
+  "algoritmo": "sha256",
+  "hash": "sha256:2822678d95c731765f9cd9fa7a201b4c28fcb63c91dd7f9c726ddab2e03af8a3",
+  "totalArquivos": 9,
+  "arquivos": [
+    {
+      "caminho": "ASSINATURA.md",
+      "tamanho": 657,
+      "sha256": "7f6122c14b1ab6b52ea7942574ae2eabd8386619f6253a0a48ddaed86b3fb745"
+    },
+    {
+      "caminho": "README.md",
+      "tamanho": 1185,
+      "sha256": "fa59591b110077578d6d2f20255147ec76fa189d045d16d2d22b289b10b01a72"
+    },
+    {
+      "caminho": "assets/style.css",
+      "tamanho": 1468,
+      "sha256": "2fbec49573dacaac7045ef4a1ca5a354fc2f7f8de4c182472a14fbd4fdf97225"
+    },
+    {
+      "caminho": "assinatura-badge.svg",
+      "tamanho": 561,
+      "sha256": "ead0df86a12e5670875affe59ab4ecd320419867c556ff2c4bb7317fe15ebb6a"
+    },
+    {
+      "caminho": "assinatura/web/SNIPPETS.md",
+      "tamanho": 3564,
+      "sha256": "94d50b59c25fa7c0c12aeb124b54ee2a8d4f4870e6f9613c110a47de093578e0"
+    },
+    {
+      "caminho": "assinatura/web/headers-netlify.txt",
+      "tamanho": 210,
+      "sha256": "cbfd7a83964bf79a3fd4b1331778798075604489e9fc2cb6dd76d95e0869ed03"
+    },
+    {
+      "caminho": "assinatura/web/headers-nginx.conf",
+      "tamanho": 243,
+      "sha256": "f514d0117b491dc8a13153242d23f1b77b976f1c027bb0bf04f1e2926ba316cb"
+    },
+    {
+      "caminho": "assinatura/web/headers-vercel.json",
+      "tamanho": 417,
+      "sha256": "0b52c992137fe8151387e5463b08ab77a6462d0b7f4e5b68cb2f451d5ad254f2"
+    },
+    {
+      "caminho": "index.html",
+      "tamanho": 3711,
+      "sha256": "21c67a2dc826c904cf15a80aa99eb5f7e37d3f9a179f81b0d5467585440a16de"
+    }
+  ]
+}

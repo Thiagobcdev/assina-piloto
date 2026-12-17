@@ -1,0 +1,35 @@
+{
+  "spec": "assinatura/v1",
+  "id": "TC-2026-0001",
+  "projeto": {
+    "slug": "assina-piloto",
+    "nome": "Piloto assina",
+    "tipos": [
+      "web"
+    ],
+    "repositorio": "https://github.com/Thiagobcdev/assina-piloto",
+    "url": "https://thiagobcdev.github.io/assina-piloto/"
+  },
+  "autor": {
+    "id": "thiagobcdev",
+    "nome": "Thiago Barreto Clemente",
+    "site": "https://thiagobcdev.github.io",
+    "chaveFingerprint": "SHA256:Zsdbqzg6yTJI38PLMtTRVNEy453RyCHQEhpYooAVoAU=",
+    "chavePublica": "q+Uohyp5uTZCGGCxR+do2T/NyQw5rJdIYk+A8AJXCVk="
+  },
+  "criadoEm": "2026-12-17T00:00:00.000Z",
+  "registroEm": "2026-12-17T19:48:24.656Z",
+  "versao": "1.0.0",
+  "conteudo": {
+    "tipo": "diretorio",
+    "algoritmo": "sha256",
+    "listaArquivos": "assinatura.arquivos.json",
+    "hash": "sha256:2822678d95c731765f9cd9fa7a201b4c28fcb63c91dd7f9c726ddab2e03af8a3",
+    "totalArquivos": 9
+  },
+  "assinatura": {
+    "algoritmo": "ed25519",
+    "valor": "Nrb+d1MNiq8fwBZsR20p+u3sIQvsGWsQ2PEXEIwftDY2QrYwlpmQRhrDa81O8hlBy7JpPTC6qHQ8pGgc7R6KCA==",
+    "assinadoEm": "2026-12-17T19:48:31.008Z"
+  }
+}

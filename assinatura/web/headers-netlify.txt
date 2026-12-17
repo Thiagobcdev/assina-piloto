@@ -1,0 +1,5 @@
+# Cole no arquivo _headers do Netlify (ou equivalente)
+/*
+  X-Assinado-Por: Thiago Barreto Clemente <TC-2026-0001>
+  X-Assinatura-Id: TC-2026-0001
+  Link: </.well-known/assinatura.json>; rel="author-signature"
